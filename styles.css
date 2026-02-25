@@ -1,0 +1,25 @@
+h1{
+    color: rgb(32, 35, 218);
+    text-align: center;
+}
+
+h2,p{
+    color: aqua;
+    text-shadow: 10cap;
+    text-align: center;
+
+}
+
+.one{
+    color: red;
+    text-align: center;
+}
+
+#two{
+    color: brown;
+    text-align: center;
+}
+*{
+    text-align: left;
+    color: blue;
+}
